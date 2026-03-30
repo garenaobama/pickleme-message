@@ -73,4 +73,7 @@ dependencies {
     implementation(libs.retrofit.converter.gson)
     implementation(libs.okhttp)
     implementation(libs.okhttp.logging.interceptor)
+
+    implementation(libs.koin.android)
+    implementation(libs.koin.androidx.compose)
 }
